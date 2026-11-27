@@ -1,3 +1,5 @@
+Note: the merge steps in this lab are wrong, do not follow.
+
 Collaborator List
 1. THWISAP NUMNIUM 682115016
 2. THUNPHISIT CHOKSAMAI 682115017
